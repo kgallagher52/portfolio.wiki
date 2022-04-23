@@ -2,4 +2,5 @@
 - Setup Navigation
 - Get components set up in ladle 
 - set up sentry
+- Figure out how I want to design my website
 
