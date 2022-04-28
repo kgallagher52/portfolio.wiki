@@ -4,4 +4,5 @@
 - set up sentry
 - Figure out how I want to design my website
 - Create my own logo
+- add Single index file to export all components
 
